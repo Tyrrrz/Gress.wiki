@@ -6,7 +6,7 @@ See the readme to learn how to use this new type.
 
 # `ProgressManager` inside of a method
 
-If you were using `ProgressManager` to split up a progress handler inside of a method using `Wrap(), then the migration path is to use the `CreateMuxer()` extension method.
+If you were using `ProgressManager` to split up a progress handler inside of a method using `Wrap()`, then the migration path is to use the `CreateMuxer()` extension method.
 
 **Gress v1.2**
 
