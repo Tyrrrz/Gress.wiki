@@ -58,7 +58,7 @@ public class MainViewModel
             for (var i = 1; i <= 100; i++)
             {
                 await Task.Delay(200);
-                operation.Report((i + 1) / 100);
+                operation.Report(i / 100.0);
             }
         }
     }
