@@ -1,5 +1,3 @@
-Previously existing `ProgressManager` has been broken up in a set of independent utilities. This guide explains how to replicate the original functionality using new APIs.
-
 # Use `Percentage` instead of `double`
 
 Previously, Gress used the `double` type to represent percentages. Going forward, it's strongly recommended to rely on the `Percentage` type instead.
