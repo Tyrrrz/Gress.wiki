@@ -88,7 +88,7 @@ public class MainViewModel
             for (var i = 1; i <= 100; i++)
             {
                 await Task.Delay(200);
-                progress .Report(Percentage.FromValue(i));
+                progress.Report(Percentage.FromValue(i));
             }
         }
     }
